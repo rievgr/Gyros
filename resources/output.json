@@ -1,0 +1,33 @@
+{
+	"assets": {
+		"5728111911155891780": {
+			"type": "3",
+			"data": {
+				"file_path": "resources\\models\\plane\\xy_plane.obj",
+				"materials": [
+					{
+						"type": 0
+					}
+				]
+			}
+		},
+		"1438467300585126999": {
+			"type": "1",
+			"data": {
+				"file_path": "resources\\brdf.png",
+				"texture_format": 4
+			}
+		},
+		"3322292557380245279": {
+			"type": "3",
+			"data": {
+				"file_path": "resources\\models\\cube.obj",
+				"materials": [
+					{
+						"type": 0
+					}
+				]
+			}
+		}
+	}
+}

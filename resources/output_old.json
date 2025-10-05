@@ -1,0 +1,20 @@
+{
+	"assets": {
+		"1383084831173227061": {
+			"type": "3",
+			"data": {
+				"file_path": "resources\\models\\cube.obj",
+				"materials": [
+					{
+						"type": 1,
+						"color_value": [
+							1.000000e+00,
+							1.000000e+00,
+							1.000000e+00
+						]
+					}
+				]
+			}
+		}
+	}
+}

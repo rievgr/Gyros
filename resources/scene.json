@@ -1,0 +1,72 @@
+{
+	"assets": {
+		"17350569271014684376": {
+			"type": "Environment",
+			"data": {
+				"file_path": "resources\\environments\\klippad_sunrise_2.hdr"
+			}
+		},
+		"11773965801266897151": {
+			"type": "Model",
+			"data": {
+				"file_path": "resources\\models\\cube.obj",
+				"materials": [
+					{
+						"material": 0
+					}
+				]
+			}
+		}
+	},
+	"entities": {
+		"4104216281048818597": {
+			"Transformation": {
+				"position": [
+					0.000000e+00,
+					0.000000e+00,
+					0.000000e+00
+				],
+				"scale": [
+					2.000000e+01,
+					2.000000e+01,
+					2.000000e+01
+				],
+				"orientation": [
+					1.000000e+00,
+					0.000000e+00,
+					0.000000e+00,
+					0.000000e+00,
+					1.000000e+00,
+					0.000000e+00,
+					0.000000e+00,
+					0.000000e+00,
+					1.000000e+00
+				]
+			},
+			"Parent": {
+				"parent": "0"
+			},
+			"Flags": {
+				"flags": "0"
+			},
+			"Model": {
+				"model": "11773965801266897151",
+				"batchIndices": {
+					"0": {
+						"u_baseColor": [
+							1.000000e+00,
+							1.000000e+00,
+							1.000000e+00
+						],
+						"u_metallic": 0.5,
+						"u_roughness": 0.5,
+						"u_ambientOcclusion": 0.000000e+00
+					}
+				}
+			},
+			"Name": {
+				"name": "theperfectcube"
+			}
+		}
+	}
+}
